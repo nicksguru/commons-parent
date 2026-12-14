@@ -5,14 +5,14 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0-RC2</version>
+        <version>4.2.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>guru.nicks.commons</groupId>
     <artifactId>parent</artifactId>
     <!-- WARNING: this version number is duplicated below -->
-    <version>400.261119.0</version><!-- BUNDLE_VERSION -->
+    <version>400.261214.0</version><!-- BUNDLE_VERSION -->
     <packaging>pom</packaging>
 
     <name>Nicks.Guru Commons Parent</name>
@@ -58,7 +58,7 @@
         <lombok.version>1.18.48</lombok.version>
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
         <mapstruct.version>1.6.3</mapstruct.version>
-        <yavi.version>0.18.0</yavi.version>
+        <yavi.version>0.18.3</yavi.version>
         <!-- also needed by the annotation processor that doesn't consult dependencyManagement -->
         <flamingock.version>1.4.5</flamingock.version>
 
@@ -80,7 +80,7 @@
             <dependency>
                 <groupId>guru.nicks.commons</groupId>
                 <artifactId>bom</artifactId>
-                <version>400.261119.0</version><!-- BUNDLE_VERSION -->
+                <version>400.261214.0</version><!-- BUNDLE_VERSION -->
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -94,12 +94,12 @@
             <dependency>
                 <groupId>ch.qos.logback</groupId>
                 <artifactId>logback-classic</artifactId>
-                <version>1.6.5</version>
+                <version>1.6.8</version>
             </dependency>
             <dependency>
                 <groupId>ch.qos.logback</groupId>
                 <artifactId>logback-core</artifactId>
-                <version>1.6.5</version>
+                <version>1.6.8</version>
             </dependency>
 
             <!-- TestContainers: core + DB providers -->
@@ -183,7 +183,7 @@
             <dependency>
                 <groupId>org.apache.groovy</groupId>
                 <artifactId>groovy-jsr223</artifactId>
-                <version>6.0.0</version>
+                <version>6.0.1</version>
             </dependency>
 
             <!-- all releases: https://github.com/spring-cloud/spring-cloud-release/tags -->
@@ -191,7 +191,7 @@
                 <groupId>org.springframework.cloud</groupId>
                 <artifactId>spring-cloud-dependencies</artifactId>
                 <!-- 2025.1 train supports Spring Boot 4.0.x (2026.0 train for Boot 4.1 has no GA yet) -->
-                <version>2026.0.0-RC2</version>
+                <version>2026.0.0</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -207,7 +207,7 @@
             <dependency>
                 <groupId>software.amazon.awssdk</groupId>
                 <artifactId>bom</artifactId>
-                <version>2.59.4</version>
+                <version>2.60.4</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -282,23 +282,23 @@
             <dependency>
                 <groupId>com.bucket4j</groupId>
                 <artifactId>bucket4j_jdk17-core</artifactId>
-                <version>8.22.0</version>
+                <version>8.23.0</version>
             </dependency>
             <dependency>
                 <groupId>com.bucket4j</groupId>
                 <artifactId>bucket4j_jdk17-redis-common</artifactId>
-                <version>8.22.0</version>
+                <version>8.23.0</version>
             </dependency>
             <dependency>
                 <groupId>com.bucket4j</groupId>
                 <artifactId>bucket4j_jdk17-redisson</artifactId>
-                <version>8.22.0</version>
+                <version>8.23.0</version>
             </dependency>
 
             <dependency>
                 <groupId>org.redisson</groupId>
                 <artifactId>redisson-spring-boot-starter</artifactId>
-                <version>4.8.0</version>
+                <version>4.9.0</version>
             </dependency>
             <!-- Spring Data Redis 4.0 pairing (Boot 4); the starter's default may drift -->
             <dependency>
@@ -442,30 +442,30 @@
             <dependency>
                 <groupId>de.codecentric</groupId>
                 <artifactId>spring-boot-admin-starter-server</artifactId>
-                <version>4.1.5</version>
+                <version>4.2.0</version>
             </dependency>
             <dependency>
                 <groupId>de.codecentric</groupId>
                 <artifactId>spring-boot-admin-starter-client</artifactId>
-                <version>4.1.4</version>
+                <version>4.2.0</version>
             </dependency>
 
             <dependency>
                 <groupId>com.nimbusds</groupId>
                 <artifactId>nimbus-jose-jwt</artifactId>
-                <version>10.10</version>
+                <version>10.11.1</version>
             </dependency>
 
             <!-- Swagger (3.x line supports Spring Boot 4) -->
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-                <version>3.2.0</version>
+                <version>3.3.0</version>
             </dependency>
             <dependency>
                 <groupId>org.springdoc</groupId>
                 <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
-                <version>3.2.0</version>
+                <version>3.3.0</version>
             </dependency>
             <!-- annotate DTOs -->
             <dependency>
@@ -484,13 +484,13 @@
             <dependency>
                 <groupId>com.github.luben</groupId>
                 <artifactId>zstd-jni</artifactId>
-                <version>1.5.7-28</version>
+                <version>1.6.0-2</version>
             </dependency>
             <!-- OneNio serializer for @Cacheable -->
             <dependency>
                 <groupId>ru.odnoklassniki</groupId>
                 <artifactId>one-nio</artifactId>
-                <version>2.5.0</version>
+                <version>2.5.1</version>
             </dependency>
 
             <!-- class generation in runtime -->
@@ -523,7 +523,7 @@
             <dependency>
                 <groupId>com.github.bastiaanjansen</groupId>
                 <artifactId>otp-java</artifactId>
-                <version>2.2.0</version>
+                <version>3.0.0</version>
             </dependency>
             <!-- QR code generator and parser -->
             <dependency>
@@ -549,7 +549,7 @@
             <dependency>
                 <groupId>com.googlecode.libphonenumber</groupId>
                 <artifactId>libphonenumber</artifactId>
-                <version>9.0.44</version>
+                <version>9.0.45</version>
             </dependency>
 
             <dependency>
@@ -591,7 +591,6 @@
                 <!-- NOTE: Hibernate bytecode enhancement (hibernate-enhance-maven-plugin) was dropped: the plugin
                      has no Hibernate 7 GA release (bytecode contracts changed), and enhancement is optional -
                      lazy loading / dirty tracking keep working via standard Hibernate proxies. -->
-
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-surefire-plugin</artifactId>
