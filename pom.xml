@@ -12,7 +12,7 @@
     <groupId>guru.nicks.commons</groupId>
     <artifactId>parent</artifactId>
     <!-- WARNING: this version number is duplicated below -->
-    <version>400.261214.1</version><!-- BUNDLE_VERSION -->
+    <version>400.261216.0</version><!-- BUNDLE_VERSION -->
     <packaging>pom</packaging>
 
     <name>Nicks.Guru Commons Parent</name>
@@ -68,7 +68,10 @@
     </properties>
 
     <repositories>
-        <!-- for groupId 'com.github.AuthorName' -->
+        <!-- for groupId 'com.github.AuthorName'.
+             WARNING (supply-chain): JitPack builds artifacts from source tags on every resolution - pin such
+             dependencies to specific commit hashes (version 'COMMIT_SHA') rather than to mutable tags, for
+             reproducible builds -->
         <repository>
             <id>jitpack.io</id>
             <url>https://jitpack.io</url>
@@ -80,7 +83,7 @@
             <dependency>
                 <groupId>guru.nicks.commons</groupId>
                 <artifactId>bom</artifactId>
-                <version>400.261214.1</version><!-- BUNDLE_VERSION -->
+                <version>400.261216.0</version><!-- BUNDLE_VERSION -->
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
